@@ -1,0 +1,157 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #e0e4ff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Contenedor principal */
+.container {
+  width: 100%;
+  max-width: 900px;
+  height: 95vh;
+  display: flex;
+  flex-direction: column;
+  border-radius: 25px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 5px solid #00b300; /* borde verde */
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+/* Header */
+.top {
+  background: #00b300; /* verde */
+  padding: 30px;
+  text-align: center;
+}
+
+.top h1 {
+  font-size: 2rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.top span {
+  display: block;
+  font-size: 1rem;
+  margin-top: 6px;
+  color: #d0f7d0; /* verde claro */
+}
+
+/* Chat */
+.chat {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  background: #f1f4ff;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Mensajes */
+.msg {
+  padding: 18px 24px;
+  border-radius: 20px;
+  max-width: 70%;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  word-wrap: break-word;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+/* Usuario */
+.user {
+  align-self: flex-end;
+  background: #00b300; /* verde */
+  color: #ffffff;
+}
+
+/* Bot */
+.bot {
+  align-self: flex-start;
+  background: #ff3b3b; /* rojo */
+  color: #ffffff;
+}
+
+/* Controles */
+.controls {
+  display: flex;
+  padding: 20px;
+  gap: 15px;
+  background: #ffffff;
+  border-top: 3px solid #00b300; /* borde verde */
+}
+
+#userInput {
+  flex: 1;
+  padding: 18px 22px;
+  border-radius: 15px;
+  border: 2px solid #00b300; /* borde verde */
+  outline: none;
+  font-size: 1.1rem;
+}
+
+button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: #00b300; /* verde */
+  color: #ffffff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #009900; /* verde oscuro */
+  transform: scale(1.05);
+}
+
+/* Scroll personalizado */
+.chat::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chat::-webkit-scrollbar-thumb {
+  background-color: rgba(0,179,0,0.5);
+  border-radius: 4px;
+}
+
+.chat::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Móvil */
+@media (max-width: 768px) {
+  .container {
+    height: 90vh;
+    max-width: 95%;
+  }
+  #userInput {
+    padding: 15px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    height: 100vh;
+    border-radius: 0;
+  }
+  #userInput {
+    padding: 12px 14px;
+  }
+}
